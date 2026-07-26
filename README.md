@@ -1,4 +1,4 @@
-# 🏠 Salary Prediction
+# 💼 Salary Prediction
 
 A Machine Learning project that predicts salary based on features like experience, department, performancescore, projectscompleted, and more.
 
