@@ -100,7 +100,7 @@ Salary-Prediction/
 Clone the repository
 
 ```bash
-git clone https://github.com/Ankit-20285/House-Price-Prediction.git
+git clone https://github.com/Ankit-20285/Salary-Prediction.git
 ```
 
 Install dependencies
